@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Internship - Dinas Pendidikan dan Kebudayaan Kota Malang</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logodikbud.png" alt="DIKBUD Kota Malang" class="logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#layanan">Layanan</a></li>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#berita">Berita</a></li>
+                <li><a href="#inovasi">Inovasi</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#informasi">Informasi Publik</a></li>
+                <li><a href="#internship">Internship</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Pendaftaran Internship</h1>
+            <h2>Dinas Pendidikan dan Kebudayaan Kota Malang</h2>
+            <p class="hero-description">Kami mengundang Anda untuk berpartisipasi dalam program magang kami. Pastikan Anda telah membaca Informasi di bawah ini sebelum melakukan pendaftaran.</p>
+            <button class="btn btn-primary" onclick="scrollToInfo()">BACA INFORMASI</button>
+        </div>
+    </section>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Informasi Section -->
+        <section class="info-section" id="info">
+            <h2>Informasi Penting Tentang Internship</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3><bold>Tujuan Program</bold></h3>
+                    <p>Bertujuan untuk memberikan pengalaman praktis kepada mahasiswa di bidang pendidikan.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3><bold>Kualifikasi</bold></h3>
+                    <p>Siswa/Mahasiswa dari semua jurusan dapat mendaftar.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3><bold>Durasi Magang</bold></h3>
+                    <p>Durasi magang bisa menyesuaikan kebutuhan dari peraturan kampus.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3><bold>Dokumen Persyaratan</bold></h3>
+                    <p>Sertakan surat pengantar kampus/sekolah, identitas mahasiswa/siswa (KTM/Kartu Pelajar), dan Surat pernyataan kesanggupan dalam mengikuti Internship di Dinas Pendidikan dan Kebudayaan Kota Malang.</p>
+                </div>
+
+                <div class="info-card download-card">
+                    <div class="info-icon">
+                        <i class="fas fa-download"></i>
+                    </div>
+                    <h3><bold>Download Guide Book</bold></h3>
+                    <p>Silakan unduh buku panduan magang berikut untuk informasi lebih lanjut.</p>
+                    <a href="Intern's Guide Dinas Pendidikan dan Kebudayaan Kota Malang.pdf" download class="btn btn-primary">Download Guide Book</a>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3><bold>Laporan Hasil Internship</bold></h3>
+                    <p>Melakukan pelaporan hasil magang yang ditandatangi oleh semua pejabat yang berwenang sesuai.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Form Pendaftaran Section -->
+        <section class="form-section" id="form">
+            <h2>Formulir Pendaftaran Internship</h2>
+            <form class="registration-form" id="registrationForm" method="POST" action="index.html">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullname">Nama Lengkap</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Masukkan nama">
+                    </div>
+                    <div class="form-group">
+                        <label for="nim">Nomor Induk Mahasiswa/Siswa (NIM/NIS)</label>
+                        <input type="text" id="nim" name="nim" placeholder="Masukkan NIM/NIS">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="university">Asal Perguruan Tinggi/Sekolah</label>
+                        <input type="text" id="university" name="university" placeholder="Masukkan asal perguruan tinggi/sekolah">
+                    </div>
+                    <div class="form-group">
+                        <label for="major">Program Studi/Jurusan</label>
+                        <input type="text" id="major" name="major" placeholder="Masukkan program studi/jurusan">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="semester">Semester/Kelas</label>
+                        <input type="text" id="semester" name="semester" placeholder="Masukkan semester/kelas">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Alamat Email Aktif</label>
+                        <input type="email" id="email" name="email" placeholder="Masukkan alamat email">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Nomor Kontak</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Masukkan nomor kontak">
+                    </div>
+                    <div class="form-group">
+                        <label for="skills">Pengetahuan/Keterampilan yang Dimiliki</label>
+                        <input type="text" id="skills" name="skills" placeholder="Masukkan Pengetahuan/Keterampilan anda">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="skills-learn">Pengetahuan/Keterampilan yang ingin didapatkan setelah Internship</label>
+                        <input type="text" id="skills-learn" name="skills-learn" placeholder="Masukkan pengalaman/keterampilan yang ingin anda dapat">
+                    </div>
+                    <div class="form-group">
+                        <label for="date-range">Periode Pelaksanaan Magang (Tanggal Mulai dan Selesai)</label>
+                        <div class="date-range-group">
+                            <input type="date" id="date-start" name="date-start">
+                            <span class="date-separator">hingga</span>
+                            <input type="date" id="date-end" name="date-end">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="duration">Durasi Magang</label>
+                        <input type="text" id="duration" name="duration" placeholder="Masukkan durasi magang">
+                    </div>
+                    <div class="form-group">
+                        <label for="document">Unggah Dokumen Persyaratan</label>
+                        <input type="file" id="document" name="document" placeholder="Unggah surat pengantar dari Instansi">
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-submit">SUBMIT PENDAFTARAN</button>
+                </div>
+            </form>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-section footer-about">
+                <div class="footer-logo">
+                    <img src="logodikbud.png" alt="DIKBUD Kota Malang" class="logo-img">
+                </div>
+                <p>Bekerja Bersama, Bersama Bekerja Untuk Mewujudkan Merdeka Belajar Mudah, Efektif, Ramah, Disiplin, Efisien, Kolaboratif, dan Akuntabel Dalam Melayani</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Alamat Kantor</h4>
+                <p>Jl. Veteran No. 19,<br>Ketawanggede,<br>Kec. Lowokwaru,<br>Kota Malang, Jawa<br>Timur 65145</p>
+                <iframe class="map-embed" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3950.8556529832265!2d112.72805!3d-7.98123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e788265a8d8d8d9%3A0x1234567890abcdef!2sDinas%20Pendidikan%20dan%20Kebudayaan%20Kota%20Malang!5e0!3m2!1sid!2sid!4v1642345678901" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="footer-section">
+                <h4>Pengunjung</h4>
+                <p>jumlah pengunjung<br>website</p>
+                <div class="visitor-counter">0052588</div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Kontak</h4>
+                <p><strong>Phone:</strong> <a href="tel:(0341)-551333">(0341)-551333</a></p>
+                <p><strong>Email:</strong> <a href="mailto:dikbud@malangkota.go.id">dikbud@malangkota.go.id</a></p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Dinas Pendidikan dan Kebudayaan Kota Malang. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Success Submit -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fas fa-paper-plane"></i>
+            </div>
+            <h2>Pendaftaran telah Terkirim!</h2>
+            <p>Proses berjalan selama 3 hari. Silakan check email anda secara berkala!</p>
+            <button class="btn btn-primary" onclick="closeSuccessModal()">KEMBALI</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
